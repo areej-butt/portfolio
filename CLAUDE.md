@@ -119,7 +119,7 @@ Built in Claude Design's `.dc.html` format, not a normal framework.
 ## Features and where they live
 
 ### Home (`Portfolio.dc.html`)
-- **Experience Road** (`CareerLevel.dc.html`): Areej runs between 7 stops (about a 30s lap). Four secrets (pet the
+- **Experience Road** (`CareerLevel.dc.html`): Areej runs between 8 stops (about a 34s lap; Sehat, the newest, is stop 2). A stop can set `bubbleW` to widen its bubble (default 236px). Four secrets (pet the
   cat, pet the dog, say hi to Areej, shake a tree) tracked in an "x/4 secrets" pill. No pop-up messages.
 - **Featured Work:** `sc-for` over the `projects` array in `renderVals()` inside `#work`. Each card is a `.work-card`
   (pastel `project.bg`) whose text lines are `.work-bit` and whose video column is `.work-shot`; they animate in when

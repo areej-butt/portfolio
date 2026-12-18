@@ -77,21 +77,21 @@
 
         <div style="position: absolute; left: -70px; right: -70px; top: 230px; height: 80px; background-image: url('uploads/road-tile-v3.png'); background-repeat: repeat-x; background-size: auto 80px; box-shadow: 0 2px 8px rgba(0,0,0,0.15); width: calc(100% + 218px)"></div>
 
-        <img class="road-tree" role="button" tabindex="0" title="Shake the tree" src="uploads/tree-round-small.webp" alt="" style="position:absolute;left:515px;width:52px;top:180px;height:59px">
-        <img class="road-tree" role="button" tabindex="0" title="Shake the tree" src="uploads/tree-simple.png" alt="" style="position:absolute;left:800px;width:64px;top:170px;height:60px">
-        <img class="road-tree" role="button" tabindex="0" title="Shake the tree" src="uploads/tree-round-small.webp" alt="" style="position:absolute;left:1090px;width:52px;top:180px;height:59px">
-        <img class="road-tree" role="button" tabindex="0" title="Shake the tree" src="uploads/tree-round-big.webp" alt="" style="position:absolute;left:1390px;width:58px;top:174px;height:65px">
-        <img ref="{{ setDogRef }}" class="road-pet road-dog" src="uploads/dog-pixel.png" alt="Pet the dog" role="button" tabindex="0" title="Pet the dog" style="position:absolute;left:2010px;width:46px;top:198px;height:37px;transform-origin:bottom center;z-index:2">
-        <sc-if value="{{ hintCat }}" hint-placeholder-val="{{ true }}"><span class="pet-hint" style="left:761px;top:160px">pet me</span></sc-if>
-        <sc-if value="{{ hintDog }}" hint-placeholder-val="{{ true }}"><span class="pet-hint" style="left:2033px;top:166px">pet me</span></sc-if>
-        <img ref="{{ setCatRef }}" class="road-pet road-cat" src="uploads/cat-pixel.png" alt="Pet the cat" role="button" tabindex="0" title="Pet the cat" style="position:absolute;left:742px;top:192px;width:34px;height:43px;z-index:2">
+        <img class="road-tree" role="button" tabindex="0" title="Shake the tree" src="uploads/tree-round-small.webp" alt="" style="position:absolute;left:815px;width:52px;top:180px;height:59px">
+        <img class="road-tree" role="button" tabindex="0" title="Shake the tree" src="uploads/tree-simple.png" alt="" style="position:absolute;left:1100px;width:64px;top:170px;height:60px">
+        <img class="road-tree" role="button" tabindex="0" title="Shake the tree" src="uploads/tree-round-small.webp" alt="" style="position:absolute;left:1390px;width:52px;top:180px;height:59px">
+        <img class="road-tree" role="button" tabindex="0" title="Shake the tree" src="uploads/tree-round-big.webp" alt="" style="position:absolute;left:1690px;width:58px;top:174px;height:65px">
+        <img ref="{{ setDogRef }}" class="road-pet road-dog" src="uploads/dog-pixel.png" alt="Pet the dog" role="button" tabindex="0" title="Pet the dog" style="position:absolute;left:2310px;width:46px;top:198px;height:37px;transform-origin:bottom center;z-index:2">
+        <sc-if value="{{ hintCat }}" hint-placeholder-val="{{ true }}"><span class="pet-hint" style="left:1061px;top:160px">pet me</span></sc-if>
+        <sc-if value="{{ hintDog }}" hint-placeholder-val="{{ true }}"><span class="pet-hint" style="left:2333px;top:166px">pet me</span></sc-if>
+        <img ref="{{ setCatRef }}" class="road-pet road-cat" src="uploads/cat-pixel.png" alt="Pet the cat" role="button" tabindex="0" title="Pet the cat" style="position:absolute;left:1042px;top:192px;width:34px;height:43px;z-index:2">
 
-        <sc-for list="{{ nodes }}" as="node" hint-placeholder-count="7">
+        <sc-for list="{{ nodes }}" as="node" hint-placeholder-count="8">
           <div style="position:absolute;top:0;left:{{ node.xPx }};width:150px;display:flex;flex-direction:column;align-items:center">
             <div style="position:relative;height:0;width:100%;display:flex;justify-content:center">
               <sc-if value="{{ node.isActive }}" hint-placeholder-val="{{ false }}">
                 <div class="road-bubble" style="position:absolute;bottom:13px;background:{{ node.color }};padding:3px;clip-path:polygon(12px 0,calc(100% - 12px) 0,calc(100% - 12px) 6px,calc(100% - 6px) 6px,calc(100% - 6px) 12px,100% 12px,100% calc(100% - 12px),calc(100% - 6px) calc(100% - 12px),calc(100% - 6px) calc(100% - 6px),calc(100% - 12px) calc(100% - 6px),calc(100% - 12px) 100%,12px 100%,12px calc(100% - 6px),6px calc(100% - 6px),6px calc(100% - 12px),0 calc(100% - 12px),0 12px,6px 12px,6px 6px,12px 6px);box-shadow:0 10px 26px rgba(33,31,46,0.16);animation:bubblePop 0.4s cubic-bezier(0.3,1.4,0.4,1) both;z-index:6;transform-origin:50% 100%">
-                  <div style="background:#fff;clip-path:polygon(12px 0,calc(100% - 12px) 0,calc(100% - 12px) 6px,calc(100% - 6px) 6px,calc(100% - 6px) 12px,100% 12px,100% calc(100% - 12px),calc(100% - 6px) calc(100% - 12px),calc(100% - 6px) calc(100% - 6px),calc(100% - 12px) calc(100% - 6px),calc(100% - 12px) 100%,12px 100%,12px calc(100% - 6px),6px calc(100% - 6px),6px calc(100% - 12px),0 calc(100% - 12px),0 12px,6px 12px,6px 6px,12px 6px);color:#211F2E;font-weight:700;font-size:12.5px;padding:12px 18px;max-width:236px;width:max-content;text-align:center">
+                  <div style="background:#fff;clip-path:polygon(12px 0,calc(100% - 12px) 0,calc(100% - 12px) 6px,calc(100% - 6px) 6px,calc(100% - 6px) 12px,100% 12px,100% calc(100% - 12px),calc(100% - 6px) calc(100% - 12px),calc(100% - 6px) calc(100% - 6px),calc(100% - 12px) calc(100% - 6px),calc(100% - 12px) 100%,12px 100%,12px calc(100% - 6px),6px calc(100% - 6px),6px calc(100% - 12px),0 calc(100% - 12px),0 12px,6px 12px,6px 6px,12px 6px);color:#211F2E;font-weight:700;font-size:12.5px;padding:12px 18px;max-width:{{ node.bubbleW }};width:max-content;text-align:center">
                     <div style="line-height:1.4">{{ node.headBefore }}<sc-if value="{{ node.headLink }}" hint-placeholder-val="{{ false }}"><a href="{{ node.link }}" target="_blank" rel="noopener noreferrer" class="road-link" style="color:{{ node.ink }};text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px;white-space:nowrap">{{ node.headLink }}<svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="square" style="margin-left:3px;vertical-align:1px"><path d="M7 17 17 7M8 7h9v9"></path></svg></a></sc-if>{{ node.headAfter }}</div>
                     <sc-if value="{{ node.subheadline }}" hint-placeholder-val="{{ false }}">
                       <div style="font-weight:600;color:#8A8494;font-size:11.5px;line-height:1.4;margin-top:6px">{{ node.subBefore }}<sc-if value="{{ node.subLink }}" hint-placeholder-val="{{ false }}"><a href="{{ node.link }}" target="_blank" rel="noopener noreferrer" class="road-link" style="color:{{ node.ink }};text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px;white-space:nowrap">{{ node.subLink }}<svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="square" style="margin-left:3px;vertical-align:1px"><path d="M7 17 17 7M8 7h9v9"></path></svg></a></sc-if>{{ node.subAfter }}</div>
@@ -129,6 +129,9 @@
               <sc-if value="{{ node.isRemote }}" hint-placeholder-val="{{ false }}">
                 <img src="k2-remote-desk.png" alt="Work-from-home desk setup" style="width:auto;max-width:215px;height:118px;object-fit:contain;margin-bottom:-14px">
               </sc-if>
+              <sc-if value="{{ node.isSehat }}" hint-placeholder-val="{{ false }}">
+                <img src="uploads/sehat-hospital.webp" alt="Sehat hospital" style="width:auto;max-width:215px;height:172px;object-fit:contain;margin-bottom:-6px">
+              </sc-if>
               <sc-if value="{{ node.isDfg }}" hint-placeholder-val="{{ false }}">
                 <img src="develop-for-good.png" alt="Develop for Good" style="width:auto;max-width:215px;height:136px;object-fit:contain;margin-bottom:-14px">
               </sc-if>
@@ -147,7 +150,7 @@
             <img src="uploads/areej-mascot-v2.webp" alt="Areej mascot" style="display:block;height:100px;width:81px;transform-origin:50% 100%;filter:drop-shadow(0 6px 6px rgba(33,31,46,0.28));animation:{{ mascotAnim }}">
           </div>
         </div>
-      </div><img src="uploads/cloud-1.png" alt="" style="position: absolute; top: 59px; left: 67px; width: 60px; opacity: 0.6; animation: cloudDrift 7s ease-in-out infinite"><img src="uploads/cloud-1.png" alt="" style="position: absolute; top: 47px; left: 811px; width: 68px; opacity: 0.7; animation: cloudDrift 8.5s ease-in-out infinite; animation-delay: 1.2s"><img src="uploads/cloud-1.png" alt="" style="position: absolute; top: 51px; left: 442px; width: 64px; opacity: 0.75; animation: cloudDrift 6.5s ease-in-out infinite; animation-delay: 2.4s"><img src="uploads/cloud-1.png" alt="" style="position: absolute; top: 55px; left: 1180px; width: 62px; opacity: 0.65; animation: cloudDrift 7.5s ease-in-out infinite; animation-delay: 0.6s"><img src="uploads/cloud-1.png" alt="" style="position: absolute; top: 49px; left: 1520px; width: 66px; opacity: 0.7; animation: cloudDrift 9s ease-in-out infinite; animation-delay: 1.8s"><img src="uploads/cloud-1.png" alt="" style="position: absolute; top: 57px; left: 1880px; width: 60px; opacity: 0.65; animation: cloudDrift 8s ease-in-out infinite; animation-delay: 3s"></div>
+      </div><img src="uploads/cloud-1.png" alt="" style="position: absolute; top: 59px; left: 67px; width: 60px; opacity: 0.6; animation: cloudDrift 7s ease-in-out infinite"><img src="uploads/cloud-1.png" alt="" style="position: absolute; top: 47px; left: 811px; width: 68px; opacity: 0.7; animation: cloudDrift 8.5s ease-in-out infinite; animation-delay: 1.2s"><img src="uploads/cloud-1.png" alt="" style="position: absolute; top: 51px; left: 442px; width: 64px; opacity: 0.75; animation: cloudDrift 6.5s ease-in-out infinite; animation-delay: 2.4s"><img src="uploads/cloud-1.png" alt="" style="position: absolute; top: 55px; left: 1180px; width: 62px; opacity: 0.65; animation: cloudDrift 7.5s ease-in-out infinite; animation-delay: 0.6s"><img src="uploads/cloud-1.png" alt="" style="position: absolute; top: 49px; left: 1520px; width: 66px; opacity: 0.7; animation: cloudDrift 9s ease-in-out infinite; animation-delay: 1.8s"><img src="uploads/cloud-1.png" alt="" style="position: absolute; top: 57px; left: 1880px; width: 60px; opacity: 0.65; animation: cloudDrift 8s ease-in-out infinite; animation-delay: 3s"><img src="uploads/cloud-1.png" alt="" style="position: absolute; top: 52px; left: 2200px; width: 64px; opacity: 0.7; animation: cloudDrift 7.8s ease-in-out infinite; animation-delay: 2s"></div>
 
     <div class="road-controls" style="margin-top:8px;display:flex;align-items:center;gap:14px">
       <button class="road-btn" onClick="{{ togglePause }}" aria-label="{{ pauseLabel }}" title="{{ pauseLabel }}" style="flex-shrink:0;width:32px;height:32px;border-radius:50%;background:#fff;border:1px solid #ECE6DA;color:#2F7A6F;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0" style-hover="border-color:#2F7A6F">
@@ -175,21 +178,23 @@ const CATEGORY_COLOR = {
   leadership: '#D98BA8',
   remote: '#7C93D4',
   dfg: '#D9506A',
+  sehat: '#4A9AF0',
 };
 // Darker text shades for link labels, so they stay readable on white.
-const LINK_INK = { remote: '#3E55A0', dfg: '#A8243F' };
+const LINK_INK = { remote: '#3E55A0', dfg: '#A8243F', sehat: '#1F5FB8' };
 const NODE_SPACING = 300;
-const STOP_OFFSET = { lwise: -23, remote: -26, dfg: -40 };
-const DOG_STOP = 1922;          // where Areej stops to say hi to the dog
-const EXIT_X = 2190;            // she runs off the end of the road...
+const STOP_OFFSET = { lwise: -23, remote: -26, dfg: -40, sehat: -58 };
+const DOG_STOP = 2222;          // where Areej stops to say hi to the dog
+const EXIT_X = 2490;            // she runs off the end of the road...
 const ENTER_X = -140;           // ...and back in from the start
-const CAT_CENTER = 759;         // cat sits between Develop for Good and Carbonteq
+const CAT_CENTER = 1059;         // cat sits between Develop for Good and Carbonteq
 const MASCOT_HALF = 40;
 const TRACK_PAD = 70;
 
 // headLink / subLink: the words in the bubble that become the link
 const RAW = [
   { category: 'foundation', role: 'Research Assistant', org: 'HCI Lab (CHISEL @ LUMS)', headline: 'Where it all began' },
+  { category: 'sehat', role: 'UI/UX Designer', org: 'Sehat', headline: 'Designing Sehat, a healthcare app', bubbleW: '268px', headLink: 'Sehat', link: 'https://mysehatonline.com', linkLabel: 'mysehatonline.com' },
   { category: 'remote', role: 'Product Designer', org: 'K2 Studio', headline: 'My first job – Rebuilding Ventura', headLink: 'Rebuilding Ventura', link: 'https://getventura.co', linkLabel: 'getventura.co' },
   { category: 'dfg', role: 'Designer', org: 'Develop for Good', headline: 'Designing MoLA Commons, an archive for African art', headLink: 'MoLA Commons', link: 'https://africanartagenda.art', linkLabel: 'African Art Agenda' },
   { category: 'design', role: 'Product Design Intern', org: 'Carbonteq', headline: 'Trained in product, design and development' },
@@ -538,6 +543,8 @@ class Component extends DCLogic {
         isLeadership: n.category === 'leadership' || n.category === 'lwise',
         isRemote: n.category === 'remote',
         isDfg: n.category === 'dfg',
+        isSehat: n.category === 'sehat',
+        bubbleW: n.bubbleW || '236px',
         hoverBase: isActive ? 'scale(1.06)' : 'scale(1)',
         roleColor: isActive ? color : '#211F2E',
         shadowOpacity: isActive ? 0.32 : 0.14,

@@ -82,9 +82,9 @@
         <img class="road-tree" role="button" tabindex="0" title="Shake the tree" src="uploads/tree-round-small.webp" alt="" style="position:absolute;left:1390px;width:52px;top:180px;height:59px">
         <img class="road-tree" role="button" tabindex="0" title="Shake the tree" src="uploads/tree-round-big.webp" alt="" style="position:absolute;left:1690px;width:58px;top:174px;height:65px">
         <img ref="{{ setDogRef }}" class="road-pet road-dog" src="uploads/dog-pixel.png" alt="Pet the dog" role="button" tabindex="0" title="Pet the dog" style="position:absolute;left:2310px;width:46px;top:198px;height:37px;transform-origin:bottom center;z-index:2">
-        <sc-if value="{{ hintCat }}" hint-placeholder-val="{{ true }}"><span class="pet-hint" style="left:1061px;top:160px">pet me</span></sc-if>
+        <sc-if value="{{ hintCat }}" hint-placeholder-val="{{ true }}"><span class="pet-hint" style="left:534px;top:160px">pet me</span></sc-if>
         <sc-if value="{{ hintDog }}" hint-placeholder-val="{{ true }}"><span class="pet-hint" style="left:2333px;top:166px">pet me</span></sc-if>
-        <img ref="{{ setCatRef }}" class="road-pet road-cat" src="uploads/cat-pixel.png" alt="Pet the cat" role="button" tabindex="0" title="Pet the cat" style="position:absolute;left:1042px;top:192px;width:34px;height:43px;z-index:2">
+        <img ref="{{ setCatRef }}" class="road-pet road-cat" src="uploads/cat-pixel.png" alt="Pet the cat" role="button" tabindex="0" title="Pet the cat" style="position:absolute;left:515px;top:192px;width:34px;height:43px;z-index:2">
 
         <sc-for list="{{ nodes }}" as="node" hint-placeholder-count="8">
           <div style="position:absolute;top:0;left:{{ node.xPx }};width:150px;display:flex;flex-direction:column;align-items:center">
@@ -109,7 +109,7 @@
             <div onClick="{{ node.select }}" style="cursor:pointer;height:230px;width:340px;max-width:340px;display:flex;align-items:flex-end;justify-content:center;transition:transform 0.45s cubic-bezier(0.3,1.3,0.5,1);transform:{{ node.hoverBase }};position:relative" style-hover="transform:scale(1.06)">
               <div style="position:absolute;bottom:-6px;left:50%;transform:translateX(-50%);width:150px;height:22px;border-radius:50%;background:radial-gradient(ellipse,rgba(33,31,46,0.9) 0%,rgba(33,31,46,0) 72%);opacity:{{ node.shadowOpacity }};transition:opacity 0.4s ease;animation:{{ node.pulseAnim }};z-index:0"></div>
               <sc-if value="{{ node.isFoundation }}" hint-placeholder-val="{{ false }}">
-                <img src="uploads/lums-building-v2.webp" alt="LUMS" style="width:auto;max-width:215px;height:88%;object-fit:contain;margin-bottom:-28px">
+                <img src="uploads/lums-building-v2.webp" alt="LUMS" style="width:auto;max-width:215px;height:88%;object-fit:contain;margin-bottom:-35px">
               </sc-if>
               <sc-if value="{{ node.isDesign }}" hint-placeholder-val="{{ false }}">
                 <img src="uploads/carbonteq-v2.webp" alt="Carbonteq" style="width:auto;max-width:215px;height:100%;object-fit:contain">
@@ -187,7 +187,7 @@ const STOP_OFFSET = { lwise: -23, remote: -26, dfg: -40, sehat: -58 };
 const DOG_STOP = 2222;          // where Areej stops to say hi to the dog
 const EXIT_X = 2490;            // she runs off the end of the road...
 const ENTER_X = -140;           // ...and back in from the start
-const CAT_CENTER = 1059;         // cat sits between Develop for Good and Carbonteq
+const CAT_CENTER = 532;          // cat sits between Sehat and K2 Studio, visible on first load
 const MASCOT_HALF = 40;
 const TRACK_PAD = 70;
 

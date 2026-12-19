@@ -70,7 +70,7 @@ There's no build step to run. To preview locally: `python3 -m http.server 8817` 
 - [ ] Experience Road arrows advance through all 5 nodes
 - [ ] All three "view case study" links work
 - [ ] About Me photo shows the correct crop (not oddly centered)
-- [ ] Resume download link works (`uploads/Areej_Butt_LUMS_Resume.docx`)
+- [ ] Resume download link works (`uploads/Areej_Butt_Resume_LUMS.docx`)
 - [ ] No console 404s other than the two known-harmless ones (a template-flash artifact on first paint, and `.image-slots.state.json` 404ing is the ONE that actually matters — see above)
 
 ## If an image ever needs re-fetching from the Design project later
